@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Màu chính của app -->
+    <color name="primary_color">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="accent_color">#FF6F00</color>
+
+    <!-- Màu nền -->
+    <color name="background_color">#F5F5F5</color>
+    <color name="result_background">#E3F2FD</color>
+
+    <!-- Màu text -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- Màu đường kẻ -->
+    <color name="divider_color">#BDBDBD</color>
+
+    <!-- Màu xếp loại -->
+    <color name="excellent_color">#4CAF50</color>
+    <color name="good_color">#2196F3</color>
+    <color name="average_color">#FF9800</color>
+    <color name="weak_color">#F44336</color>
+</resources>
